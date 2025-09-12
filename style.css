@@ -16,15 +16,27 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px;
-    background: #f4f4f4;
+    padding: 20px; 
+    background: #e6a94e;
   }
   
   .logo {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .logo .main-title {
     font-size: 24px;
     font-weight: bold;
-    color: #e4aa00;
+    color: black;
   }
+  
+  .logo .subtitle {
+    font-size: 14px;
+    color: black;
+    margin-top: 2px;
+  }
+  
   
   nav ul {
     list-style: none;
@@ -86,35 +98,80 @@
   
   .card img {
     width: 100%;
-    border-radius: 5px;
   }
   
   .card p {
     margin-top: 10px;
     font-weight: bold;
+    text-align: center;   
+  }
+  .eat .card img {
+    border: 6px solid #d8dce6;
   }
   
   /* Healthy Recipes Section */
+  .healthy-wrapper {
+    background: #d8dce6;
+    width: 100%;
+  }
   .healthy {
-    background: #e9eef5;
+    background: #d8dce6;
     padding: 40px 20px;
   }
+  .healthy .card {
+    background: #fff;
+    overflow: hidden;
+    max-width: 200px;
+  }
+  
+  .healthy .card img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  
+  .healthy .card-label {
+    background: #fff;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 14px;
+  }
+  
   
   /* Footer */
   footer {
-    background: #333;
-    color: #fff;
-    padding: 20px;
-    text-align: center;
+    background: #e6a94e;
+    color: black;
+    padding: 30px 40px;
+    text-align: left;
+  }
+  
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    min-height: 100px;
+  }
+  
+  .footer-content p {
+    margin: 0;
+    font-size: 14px;
   }
   
   .footer-links {
-    margin-top: 10px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
   }
   
   .footer-links a {
-    color: #fff;
-    margin: 0 10px;
+    color: black;
     text-decoration: none;
+    font-size: 14px;
   }
+  
   
